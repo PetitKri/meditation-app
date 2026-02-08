@@ -1,0 +1,60 @@
+body{
+    background-color: rgb(226, 208, 183);
+}
+#header{
+    display: flex;
+    justify-content: center;
+}
+
+h1{
+    font-size: 40px;
+}
+
+.highlited{
+    font-size: 60px;
+    font-weight: bold;
+    color: black;
+    background-color: darkseagreen;
+    border-radius: 30px;
+    font-style: italic;
+}
+
+#btn-container{
+    display: flex;
+    justify-content: space-around;
+}
+
+#btn{
+    margin-top: 200px;
+    background:darkseagreen ;
+    padding: 25px;
+    border-radius: 20px;
+    border: none;
+}
+
+#btn:hover{
+    background: linear-gradient(to right, #FDBB2D, #FFABAB);
+}
+
+a{
+    text-decoration: none;
+    font-size: 25px;
+    color: black;
+    font-weight: bolder;
+}
+
+#myVideo{
+    top:-250px;
+    left:0;
+    min-width: 100%;
+    z-index: -1;
+    position: fixed;
+}
+
+
+@media all and (max-width: 500px){
+    #btn{
+        padding: 15px;
+    }
+
+}   

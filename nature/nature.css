@@ -1,0 +1,56 @@
+body{
+    background-color: rgb(19, 30, 4);
+}
+
+#container-countdown{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+#countdown{
+    font-size: 50px;
+    margin-top: 50px;
+    background: linear-gradient(to right, #749124, #b7c5ce);
+    border-radius: 20px;
+    padding: 20px;
+}
+
+#text{
+    font-size: 28px;
+    margin-top: 200px;
+}
+
+p{
+    color: white;
+}
+
+#myVideo{
+    top:-550px;
+    left:0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+    position: fixed;
+}
+
+#myButton{
+    display: none;
+}
+
+@media all and (max-width: 500px){
+    #text{
+    font-size: 20px;
+    }
+
+    #myButton{
+        display: block;
+        padding: 10px;
+        border-radius: 20px;
+        background-color: #749124;
+        color: white;
+
+    }
+
+}  
